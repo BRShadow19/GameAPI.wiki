@@ -2,6 +2,8 @@
 
 The URLs for these instructions will be for running on localhost, port 5000. You will need to change them in your HTTP requests for whatever IP and port you run GameAPI on. More commands will be added in the future!
 
+Check out the [example JSON responses](https://github.com/BRShadow19/GameAPI/tree/main/Example%20JSONs)
+
 ### Champion Mastery
 http://127.0.0.1:5000/league/mastery/SummonerName
 <br />
